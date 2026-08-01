@@ -4,7 +4,7 @@ using namespace std;
 
 #define tam 5
 
-int pesquisaBinaria(int *array, int procurado){
+int pesquisaBinaria(int *array, int tam,int procurado){
 	int li=0;
 	int ls=tam-1;
 	int meio,chute;
