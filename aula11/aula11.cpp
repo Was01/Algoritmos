@@ -2,7 +2,7 @@
 
 using namespace std;
 
-#define tam 5
+
 
 int pesquisaBinaria(int *array, int tam,int procurado){
 	int li=0;
@@ -25,8 +25,9 @@ int pesquisaBinaria(int *array, int tam,int procurado){
 int main(){
 	int lista []={1,3,5,6,7};
 	int procurado;
+	int tam=sizeof(lista)/sizeof(lista[0]);
 	cout<<"Digite o valor procurado: ";
 	cin>>procurado;
-	cout<<"Posicao: "<<pesquisaBinaria(lista,procurado)<<endl;
+	cout<<"Posicao: "<<pesquisaBinaria(lista,tam,procurado)<<endl;
 	return 0;
 }
